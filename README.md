@@ -18,8 +18,8 @@ A C++ console program that compares the stamina and level of two heroes. It was 
 Prerequisites: a C++ compiler with C++11 support, such as g++ (MinGW on Windows).
 
 ```bash
-git clone https://github.com/rifkihariyanto25/Project_Sederhana.git
-cd Project_Sederhana
+git clone https://github.com/rifkihariyanto25/cpp-hero-comparison.git
+cd cpp-hero-comparison
 g++ -std=c++11 main.cpp -o hero
 ./hero
 ```
