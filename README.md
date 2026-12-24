@@ -1,21 +1,21 @@
-# Perbandingan Dua Hero
+# Two-Hero Comparison
 
-Program konsol C++ yang membandingkan stamina dan level dua hero. Proyek ini merupakan latihan dasar percabangan dan perulangan.
+A C++ console program that compares the stamina and level of two heroes. It was built to practice basic conditionals and loops.
 
-## Fitur
+## Features
 
-- Input nama, stamina, dan level untuk dua hero
-- Penolakan nama hero yang sama
-- Penentuan hero yang unggul beserta selisih nilainya
+- Input for the name, stamina, and level of two heroes
+- Rejection of duplicate hero names
+- Identification of the stronger hero and the difference in values
 
-## Teknologi
+## Tech Stack
 
 - C++
 - Code::Blocks (`mobilelegend1.cbp`)
 
-## Cara Menjalankan
+## Getting Started
 
-Prasyarat: kompiler C++ yang mendukung C++11, misalnya g++ (MinGW pada Windows).
+Prerequisites: a C++ compiler with C++11 support, such as g++ (MinGW on Windows).
 
 ```bash
 git clone https://github.com/rifkihariyanto25/Project_Sederhana.git
